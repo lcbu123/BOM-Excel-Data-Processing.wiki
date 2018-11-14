@@ -1,1 +1,0 @@
-![Snapshot](https://github.com/lcbu123/BOM-Excel-Data-Processing/blob/master/Snapshot.png)
